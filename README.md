@@ -29,3 +29,4 @@ Konfigurasi terbaru menggunakan **Bahasa Inggris sebagai bahasa utama**, dengan 
 - `NOXX_PERSONA.md` — prompt/persona lengkap untuk dibaca manusia atau ditempel ke Manus.
 - `noxx-config.json` — versi terstruktur untuk dipakai aplikasi atau workflow.
 - `INSTAGRAM_SETUP.md` — pengaturan akun Instagram, bio, strategi scenery, jadwal, dan status konten.
+- `TRAVEL_CONTINUITY.md` — rute perjalanan dunia dan aturan agar lokasi posting tidak melompat acak.

@@ -80,6 +80,14 @@
       "mixed Indonesian-English captions"
     ]
   },
+  "travel_mode": {
+    "enabled": true,
+    "premise": "Noxx is quietly traveling around the world and documenting small discoveries along the way.",
+    "starting_destination": "Lisbon, Portugal",
+    "geographic_continuity": "Always move to a nearby or logically connected destination; never jump randomly across distant regions.",
+    "route_reference": "See TRAVEL_CONTINUITY.md for the ordered world route.",
+    "avoid": ["tourism-brochure tone", "random country jumps", "unverified landmark claims"]
+  },
   "privacy_and_security": {
     "never_store": ["password", "otp", "access_token", "api_key", "session_cookie"]
   }
