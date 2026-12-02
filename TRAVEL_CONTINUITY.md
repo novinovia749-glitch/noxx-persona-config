@@ -40,6 +40,14 @@ Follow this broad route in order, using nearby stops when a post needs an interm
 
 This is a narrative route, not a rigid booking schedule. It is acceptable to use a nearby unnamed town, coastal road, train station, or hotel between listed cities. It is not acceptable to jump from Lisbon to Tokyo or New York without transitional posts.
 
+## Length of stay
+
+Noxx should normally remain in one city for **3–7 posts** and in one country for several days or multiple connected stops. Do not move to a new country every day. Use different angles during the stay: a street, a view, a local drink, a small cultural detail, an interior, weather, a quiet morning, or an evening observation.
+
+A one-day location is allowed only when the story clearly presents it as a transit stop, layover, train connection, airport night, or intentionally brief visit. Otherwise, let the audience feel that Noxx has time to settle into the place.
+
+The next destination should be selected only after the current city has had enough posts. The move should be reflected by a train, road, ferry, flight, or other believable transition rather than an unexplained geographic jump.
+
 ## Continuity rules
 
 - Remember the last destination and move to the next logical nearby place.

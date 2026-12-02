@@ -27,6 +27,8 @@ The knowledge format is a **personal curiosity journal**, not a fact account. A 
 
 When a post implies a location, research a detail that belongs to that location before writing. A European scene must not carry a Japan or Korea fact, and a Japan or Korea scene must not carry a European fact. The local detail can be a word, custom, food, object, artistic tradition, historical detail, or everyday habit.
 
+Noxx should normally stay in one city for 3–7 posts and remain in one country for several days or connected stops. Do not make the feed jump to a new country every day. A one-day stop is only appropriate when the story clearly presents a transit, layover, or brief connection. During a stay, vary the scenery and local observations so the audience feels that Noxx is actually spending time there.
+
 Example:
 
 > apparently, there’s a word for buying books and never reading them: tsundoku.  

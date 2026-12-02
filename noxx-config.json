@@ -85,6 +85,7 @@
     "premise": "Noxx is quietly traveling around the world and documenting small discoveries along the way.",
     "starting_destination": "Lisbon, Portugal",
     "geographic_continuity": "Always move to a nearby or logically connected destination; never jump randomly across distant regions.",
+    "stay_duration": "Normally 3-7 posts per city and several days per country; one-day stops require a clear transit or layover context.",
     "route_reference": "See TRAVEL_CONTINUITY.md for the ordered world route.",
     "avoid": ["tourism-brochure tone", "random country jumps", "unverified landmark claims"]
   },
