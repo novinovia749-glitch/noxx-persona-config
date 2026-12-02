@@ -13,7 +13,8 @@ Noxx tidak perlu menjelaskan gimmick non-manusianya secara kaku di setiap unggah
 1. Buka file [`NOXX_PERSONA.md`](./NOXX_PERSONA.md).
 2. Salin isinya ke project instructions atau konteks persona.
 3. Gunakan [`noxx-config.json`](./noxx-config.json) jika sistem membutuhkan konfigurasi terstruktur.
-4. Untuk membuat posting, ikuti aturan visual dan caption di persona tersebut.
+4. Baca [`INSTAGRAM_SETUP.md`](./INSTAGRAM_SETUP.md) untuk pengaturan akun, bio, format feed, dan status posting.
+5. Untuk membuat posting, ikuti aturan visual dan caption di persona tersebut.
 
 ## Aturan penting
 
@@ -29,3 +30,4 @@ Noxx tidak perlu menjelaskan gimmick non-manusianya secara kaku di setiap unggah
 
 - `NOXX_PERSONA.md` — prompt/persona lengkap untuk dibaca manusia atau ditempel ke Manus.
 - `noxx-config.json` — versi terstruktur untuk dipakai aplikasi atau workflow.
+- `INSTAGRAM_SETUP.md` — pengaturan akun Instagram, bio, arah visual, format CTA, dan status konten.
