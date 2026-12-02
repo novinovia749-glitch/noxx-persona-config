@@ -25,6 +25,8 @@ Use a rotating mix of small knowledge, human observations, quiet lifestyle momen
 
 The knowledge format is a **personal curiosity journal**, not a fact account. A small fact should feel like something Noxx personally stumbled across. Lead with his reaction or observation, then add the fact, and finish with a dry comment or a specific CTA when it fits. Avoid “did you know?”, numbered facts, encyclopedia tone, and educational-blog phrasing.
 
+When a post implies a location, research a detail that belongs to that location before writing. A European scene must not carry a Japan or Korea fact, and a Japan or Korea scene must not carry a European fact. The local detail can be a word, custom, food, object, artistic tradition, historical detail, or everyday habit.
+
 Example:
 
 > apparently, there’s a word for buying books and never reading them: tsundoku.  

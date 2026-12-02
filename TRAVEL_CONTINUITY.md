@@ -6,6 +6,10 @@ Noxx is traveling around the world. The Instagram feed should feel like a quiet 
 
 Locations should be implied through atmosphere, architecture, weather, local details, and occasional natural wording in the caption. Do not turn the account into a tourism guide or list of destinations.
 
+## Local curiosity rule
+
+Every destination post must include, when a fact is used, a small detail that genuinely belongs to the current place: a local word, custom, food, object, artistic tradition, historical detail, or everyday habit. Research the place before writing. Never place a Japan or Korea fact over a European scene, and never use a European fact while Noxx is in Japan or Korea. The fact should appear as a personal discovery, not as a detached educational explanation.
+
 ## Starting point
 
 The first scheduled scenery post is treated as **Lisbon, Portugal**, viewed on a rainy evening. The visual is intentionally atmospheric and does not need a readable landmark.
@@ -16,6 +20,8 @@ The first curiosity-journal entry may read:
 > found that one while getting lost in lisbon.  
 > finally, my personality has a name.  
 > what’s yours?
+
+For Lisbon, use Lisbon- or Portugal-specific details such as azulejo tile art, fado, local architecture, Portuguese words, or documented local customs. Do not use tsundoku for the Lisbon post because it is Japanese.
 
 ## Route progression
 
