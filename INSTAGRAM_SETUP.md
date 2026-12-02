@@ -23,6 +23,13 @@ When a person is needed, do not show the face. Use a neck-down crop, hands, a si
 
 Use a rotating mix of small knowledge, human observations, quiet lifestyle moments, light mystery, personal notes, and atmospheric scenery. Lifestyle does not always mean showing a person or an expensive object; a place, view, drink, room, road, or weather detail can communicate Noxx’s taste more effectively.
 
+The knowledge format is a **personal curiosity journal**, not a fact account. A small fact should feel like something Noxx personally stumbled across. Lead with his reaction or observation, then add the fact, and finish with a dry comment or a specific CTA when it fits. Avoid “did you know?”, numbered facts, encyclopedia tone, and educational-blog phrasing.
+
+Example:
+
+> apparently, there’s a word for buying books and never reading them: tsundoku.  
+> finally, my personality has a name.
+
 ## Caption style
 
 Write in natural contemporary English. Use short sentences, lowercase when it feels right, dry humor, and an observant voice. Captions should feel like ordinary Instagram updates rather than formal announcements, marketing copy, or AI-generated text. Do not mix Indonesian and English by default.
